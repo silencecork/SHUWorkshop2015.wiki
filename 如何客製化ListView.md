@@ -18,5 +18,8 @@
 <br>所以我們的著眼點將在Adapter上</br>
 <br><P.S. Adapter是一個軟體的Desgin Pattern，有興趣想了解的可以參考[Wiki Adapter](http://en.wikipedia.org/wiki/Adapter_pattern)<br>
 
+##準備資料
+
+
 ##Adapter如何告訴ListView要怎麼呈現？
 一般要客製化ListView，自己寫Adapter可以從繼承`BaseAdapter`開始
